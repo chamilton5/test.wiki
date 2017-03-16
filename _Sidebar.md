@@ -1,7 +1,5 @@
 # My menu
 
-[Home][Home]
-
 <details>
 <summary>Dropdown Test</summary>
 * [Home][Home]
