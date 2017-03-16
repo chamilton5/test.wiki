@@ -1,8 +1,6 @@
 # My menu
 
-* [Home][Home]
-
-[home]:https://github.com/test/wiki/Home
+* [Home][https://github.com/test/wiki/Home]
 
 <details>
 <summary>Dropdown Test</summary>
