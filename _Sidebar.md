@@ -1,6 +1,6 @@
 # My menu
 
-*[Home][Home]
+* [Home][Home]
 
 [home]:https://github.com/test/wiki/Home
 
